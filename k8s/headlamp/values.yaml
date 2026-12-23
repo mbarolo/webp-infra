@@ -1,0 +1,5 @@
+config:
+  unsafeUseServiceAccountToken: true # activar mfa en cloudflare
+clusterRoleBinding:
+  create: true
+  clusterRoleName: view
