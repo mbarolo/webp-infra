@@ -55,7 +55,7 @@ mkdir -p ~/.kube
 Valores default
 
 ```bash
-helm install arc \
+helm install arc \ # *arc* <- release name
   --namespace ghub-arc \
   --create-namespace \
   --version 0.15.1 \
