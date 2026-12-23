@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: webp-backend
+  namespace: webp-backend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: webp-backend
+  template:
+    metadata:
+      labels:
+        app: webp-backend
+    spec:
+      imagePullSecrets:
+        - name: regcred
+      containers:
+        - name: web
+          image: ghcr.io/mbarolo/webp-backend:develop
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8080
