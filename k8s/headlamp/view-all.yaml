@@ -24,4 +24,4 @@ roleRef:
 subjects:
   - kind: ServiceAccount
     name: headlamp
-    namespace: <namespace>
+    namespace: kube-system
